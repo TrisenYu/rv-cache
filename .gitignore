@@ -1,0 +1,6 @@
+*.exe
+*.so
+*.lib
+*.dll
+*.out
+/**/build/*
